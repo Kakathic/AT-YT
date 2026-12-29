@@ -82,7 +82,7 @@ Taicli "$GITPATCH" "patch.jar"
 # Tùy chọn 
 [ "$AMOLED" == 'true' ] && amoled2='-Amoled'
 [ "$AMOLED" == 'true' ] || theme='-d "Theme"'
-[ "$TYPE" == 'true' ] && Mro='-d "GmsCore support"'
+[ "$TYPE" == 'true' ] && Mro='-d "MicroG support"'
 
 # Xoá lib dựa vào abi
 if [ "$DEVICE" == "arm64-v8a" ];then
